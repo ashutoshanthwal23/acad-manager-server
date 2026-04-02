@@ -13,14 +13,14 @@ const app = express();
 
 app.get("/", (_req, res) => {
   res.json({
-    message: "Welcome to Campus connect Backend API",
+    message: "Welcome to AcadManager Backend API",
   });
 });
 
 // Middleware
 const allowedOrigins = [
   /^http:\/\/localhost:\d+$/,
-  process.env.FRONTEND_URL || "https://department-ms.vercel.app",
+  process.env.FRONTEND_URL
 ];
 
 app.use(
